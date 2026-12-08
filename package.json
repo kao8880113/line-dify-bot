@@ -1,0 +1,10 @@
+{
+  "name": "line-dify-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "LINE公式アカウントのメッセージをDifyのチャットボットへ中継するサーバー",
+  "engines": {
+    "node": ">=18"
+  }
+}
